@@ -1,6 +1,6 @@
 {
   "name": "pen-management-api",
-   "private": true,
+  "private": true,
   "version": "1.0.0",
   "description": "Pen Management backend API rewriting in TS",
   "license": "UNLICENSED",
