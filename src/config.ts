@@ -1,5 +1,4 @@
 import * as z from "zod";
-import dotenv from "dotenv";
 
 const envSchema = z.object({
   NODE_ENV: z
@@ -8,7 +7,7 @@ const envSchema = z.object({
   PORT: z.coerce
     .number({
       error: () => {
-        "The port should be a number!";
+        return "The port should be a number!";
       },
     })
     .int()
@@ -16,7 +15,5 @@ const envSchema = z.object({
     .max(65535)
     .default(3000),
 });
-
-dotenv.config();
 
 export const config = envSchema.parse(process.env);
