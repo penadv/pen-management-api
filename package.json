@@ -6,8 +6,8 @@
   "license": "UNLICENSED",
   "type": "module",
   "scripts": {
-    "start": "node ./dist/index.js",
-    "dev": "tsc --watch",
+    "start": "npm run build && node ./dist/server.js",
+    "dev": "tsc watch src/server.ts",
     "build": "tsc",
     "lint": "eslint .",
     "format": "prettier --write .",
@@ -15,16 +15,20 @@
     "test": "vitest"
   },
   "dependencies": {
+    "dotenv": "^18.0.8",
     "express": "^5.3.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@types/express": "^5.0.6",
     "@types/node": "^26.6.5",
+    "@types/supertest": "^7.2.1",
     "eslint": "^10.13.0",
     "prettier": "^3.9.10",
+    "supertest": "^7.3.1",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.72.0",
-    "vitest": "^5.0.5"
+    "vitest": "^5.0.5",
+    "zod": "^4.6.7"
   }
 }
