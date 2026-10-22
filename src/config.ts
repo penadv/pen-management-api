@@ -16,4 +16,14 @@ const envSchema = z.object({
     .default(3000),
 });
 
-export const config = envSchema.parse(process.env);
+const result = envSchema.safeParse(process.env);
+
+if (!result.success) {
+  console.error("Invalid environment configuration:");
+  for (const issue of result.error.issues) {
+    console.error(`  ${issue.path.join(".")}: ${issue.message}`);
+  }
+  process.exit(1);
+}
+
+export const config = result.data;
