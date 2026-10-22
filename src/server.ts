@@ -1,5 +1,5 @@
 import createApp from "./app.js";
-import { config } from ".q/config.js";
+import { config } from "./config.js";
 
 const PORT = config.PORT;
 const app = createApp();
