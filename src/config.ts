@@ -10,9 +10,9 @@ const envSchema = z.object({
         return "The port should be a number!";
       },
     })
-    .int()
-    .min(1)
-    .max(65535)
+    .int("Port must be an int")
+    .min(1, "Port must be between 1 and 65535")
+    .max(65535, "Port must be between 1 and 65535")
     .default(3000),
 });
 
