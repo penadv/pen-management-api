@@ -1,10 +1,9 @@
 import express from "express";
 
-const app = express();
-
 export default function createApp() {
+  const app = express();
   app.get("/health", (_, res) => {
-    res.status(200).send({ status: "ok" });
+    res.json({ status: "ok" });
   });
 
   return app;
