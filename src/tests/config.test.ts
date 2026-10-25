@@ -1,6 +1,5 @@
 import { expect, test } from "vitest";
-import { loadConfig } from "../config.js";
-import { ConfigError } from "../config.js";
+import { ConfigError, loadConfig } from "../config.js";
 
 test("Uses default when env is empty", () => {
   const env = loadConfig({});
@@ -9,7 +8,7 @@ test("Uses default when env is empty", () => {
   expect(env.LOG_LEVEL).toBe("info");
 });
 
-test("Check if the port is a valid number", () => {
+test("Check reading PORT from env", () => {
   const env = loadConfig({ PORT: "8080" });
   expect(env.PORT).toBe(8080);
 });
@@ -21,7 +20,7 @@ test("Reject wrong NODE_ENV value", () => {
 });
 
 test.each(["abc", "0", "70000", "3.5"])(
-  "Reject non-numeric and non-int port numbers",
+  "Reject non-numeric and non-int port numbers: tested port = %i",
   (port) => {
     expect(() => {
       loadConfig({ PORT: port });
