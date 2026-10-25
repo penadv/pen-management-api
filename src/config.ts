@@ -14,16 +14,33 @@ const envSchema = z.object({
     .min(1, "Port must be between 1 and 65535")
     .max(65535, "Port must be between 1 and 65535")
     .default(3000),
+  LOG_LEVEL: z.enum([
+    "fatal",
+    "error",
+    "warn",
+    "info",
+    "debug",
+    "trace",
+    "silent",
+    "info",
+  ]),
 });
 
-const result = envSchema.safeParse(process.env);
+export type Config = z.infer<typeof envSchema>;
 
-if (!result.success) {
-  console.error("Invalid environment configuration:");
-  for (const issue of result.error.issues) {
-    console.error(`  ${issue.path.join(".")}: ${issue.message}`);
+export class ConfigError extends Error {
+  public readonly issues: z.core.$ZodIssue[];
+
+  constructor(issues: z.core.$ZodIssue[]) {
+    super("Invalid environment configuration");
+    this.issues = issues;
   }
-  process.exit(1);
 }
 
-export const config = result.data;
+export function loadConfig(env: NodeJS.ProcessEnv): Config {
+  const result = envSchema.safeParse(env);
+  if (!result.success) {
+    throw new ConfigError(result.error.issues);
+  }
+  return result.data;
+}
