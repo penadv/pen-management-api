@@ -15,16 +15,7 @@ const envSchema = z.object({
     .max(65535, "Port must be between 1 and 65535")
     .default(3000),
   LOG_LEVEL: z
-    .enum([
-      "fatal",
-      "error",
-      "warn",
-      "info",
-      "debug",
-      "trace",
-      "silent",
-      "info",
-    ])
+    .enum(["fatal", "error", "warn", "info", "debug", "trace", "silent"])
     .default("info"),
 });
 

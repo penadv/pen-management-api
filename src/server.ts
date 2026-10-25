@@ -1,11 +1,12 @@
 import createApp from "./app.js";
-import { ConfigError, loadConfig } from "./config.js";
+import { ConfigError, loadConfig, type Config } from "./config.js";
 
-let PORT;
+let PORT: number;
+let env: Config;
 
 try {
-  const env = loadConfig(process.env);
-  PORT = env?.PORT;
+  env = loadConfig(process.env);
+  PORT = env.PORT;
 } catch (error) {
   if (error instanceof ConfigError) {
     console.error("Invalid environment configuration:");
@@ -18,6 +19,10 @@ try {
 }
 const app = createApp();
 
-app.listen(PORT, () => {
+app.listen(PORT, (error) => {
+  if (error) {
+    console.error(`Failed to listen on port ${PORT}:`, error);
+    process.exit(1);
+  }
   console.log(`Listening on port ${PORT}`);
 });
