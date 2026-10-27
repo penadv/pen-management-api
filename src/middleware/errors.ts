@@ -23,7 +23,12 @@ export function errorMiddleware(
         code: "VALIDATION_ERROR",
         message: "Validation failed",
         requestId: "3f2c9a1e-...",
-        details: err.issues,
+        details: err.issues.map((issue) => {
+          return {
+            path: issue.path.join(","),
+            message: issue.message,
+          };
+        }),
       },
     };
     res.status(400).json(error);

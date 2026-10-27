@@ -34,7 +34,7 @@ test("Throw ZodError that has details listing of errors", async () => {
   expect(response.body.error.details[0].message).toBe(
     "Invalid input: expected string, received undefined",
   );
-  expect(response.body.error.details[0].path[0]).toBe("name");
+  expect(response.body.error.details[0].path).toBe("name");
   expect(response.status).toBe(400);
 });
 
