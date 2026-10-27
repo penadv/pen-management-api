@@ -1,0 +1,23 @@
+export class AppError extends Error {
+  public readonly statusCode: number;
+  public readonly code: string;
+
+  constructor(message: string, statusCode: number, code: string) {
+    super(message);
+    this.statusCode = statusCode;
+    this.code = code;
+    this.name = new.target.name;
+  }
+}
+
+export class NotFoundError extends AppError {
+  constructor(message: string = "Resource not found") {
+    super(message, 404, "NOT_FOUND");
+  }
+}
+
+export class ValidationError extends AppError {
+  constructor() {
+    super("Validation error", 400, "VALIDATION_ERROR");
+  }
+}
