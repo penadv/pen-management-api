@@ -1,16 +1,20 @@
-import pino from "pino";
+import pino, { type LoggerOptions } from "pino";
 import type { Config } from "./config.js";
 
 export function createLogger(config: Config) {
-  const logger = pino({
-    level: config.LOG_LEVEL,
-    transport: {
-      target: "pino-pretty",
-      options: {
-        colorize: true,
-      },
-    },
-  });
+  const options = buildLoggerOptions(config);
+  return pino(options);
+}
 
-  return logger;
+function buildLoggerOptions(config: Config): LoggerOptions {
+  const level = config.NODE_ENV === "test" ? "silent" : config.LOG_LEVEL;
+
+  if (config.NODE_ENV === "development") {
+    return {
+      level,
+      transport: { target: "pino-pretty", options: { colorize: true } },
+    };
+  }
+
+  return { level };
 }
