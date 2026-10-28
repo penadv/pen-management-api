@@ -13,7 +13,7 @@ export function errorMiddleware(
       error: {
         code: err.code,
         message: err.message,
-        requestId: "3f2c9a1e-...",
+        requestId: res.locals.requestId,
       },
     };
     res.status(err.statusCode).json(error);
@@ -22,7 +22,7 @@ export function errorMiddleware(
       error: {
         code: "VALIDATION_ERROR",
         message: "Validation failed",
-        requestId: "3f2c9a1e-...",
+        requestId: res.locals.requestId,
         details: err.issues.map((issue) => {
           return {
             path: issue.path.join(","),
@@ -37,7 +37,7 @@ export function errorMiddleware(
       error: {
         code: "INTERNAL_ERROR",
         message: "Internal server error",
-        requestId: "3f2c9a1e-...",
+        requestId: res.locals.requestId,
       },
     };
     res.status(500).json(error);
