@@ -63,11 +63,14 @@ test("Handling Malformed JSON data", async () => {
 
 test("The 500 error is logged with a stack", async () => {
   const { app, lines } = buildTestApp();
-  const response = await request(app).get("/internal-error");
+  const response = await request(app).get("/throw-generic-error");
   expect(response.body.error.code).toBe("INTERNAL_ERROR");
   expect(response.status).toBe(500);
-  expect(lines[0]).toContain("test");
-  expect(JSON.stringify(response.body)).not.toContain("test");
+  const log = JSON.parse(lines[0]!);
+  expect(log.level).toBe(50);
+  expect(log.err.message).toBe("secret");
+  expect(log.err.stack).toBeDefined();
+  expect(JSON.stringify(response.body)).not.toContain("secret");
 });
 
 test("The requestId in an error body equals the x-request-id header and the log", async () => {
@@ -76,6 +79,9 @@ test("The requestId in an error body equals the x-request-id header and the log"
   expect(lines[0]).not.toBe(undefined);
   const log = JSON.parse(lines[0]!);
   expect(response.body.error.requestId).toEqual(log.requestId);
+  expect(response.body.error.requestId).toEqual(
+    response.headers["x-request-id"],
+  );
 });
 
 function buildTestApp() {
@@ -101,15 +107,12 @@ function buildTestApp() {
   app.get("/async-route-error", async () => {
     throw new Error("test");
   });
-  app.get("/internal-error", () => {
-    throw new Error("test");
-  });
   app.post("/bad-json", (_, res) => {
     res.send({ status: "not ok" });
   });
 
-  app.use(translateBodyParserError);
   app.use(notFoundHandler);
+  app.use(translateBodyParserError);
   app.use(errorMiddleware(logger));
 
   return { app, lines };
