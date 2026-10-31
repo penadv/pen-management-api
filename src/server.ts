@@ -1,5 +1,6 @@
 import createApp from "./app.js";
 import { ConfigError, loadConfig, type Config } from "./config.js";
+import { createLogger } from "./logger.js";
 
 let PORT: number;
 let env: Config;
@@ -17,7 +18,10 @@ try {
   }
   throw error;
 }
-const app = createApp();
+
+const logger = createLogger(env);
+
+const app = createApp(logger);
 
 app.listen(PORT, (error) => {
   if (error) {
