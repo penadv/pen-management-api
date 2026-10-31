@@ -4,6 +4,7 @@ import request from "supertest";
 import express from "express";
 import { errorMiddleware, notFoundHandler } from "../middleware/errors.js";
 import { NotFoundError } from "../errors.js";
+import pino from "pino";
 
 test("Returns 404 in the error shape for an unmatched route", async () => {
   const app = buildTestApp();
@@ -46,6 +47,9 @@ test("Handling async route that rejects", async () => {
 });
 
 function buildTestApp() {
+  const lines: string[] = [];
+  const logger = pino({ level: "info" }, { write: (line) => lines.push(line) });
+
   const app = express();
   app.get("/throw-generic-error", () => {
     throw new Error("secret");
@@ -63,7 +67,7 @@ function buildTestApp() {
     throw new Error("test");
   });
   app.use(notFoundHandler);
-  app.use(errorMiddleware);
+  app.use(errorMiddleware(logger));
 
   return app;
 }
