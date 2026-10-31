@@ -1,6 +1,6 @@
 import type { Request, Response, NextFunction } from "express";
 import { ZodError } from "zod";
-import { AppError, NotFoundError } from "../errors.js";
+import { AppError, BadRequestError, NotFoundError } from "../errors.js";
 import type { Logger } from "pino";
 
 export function errorMiddleware(logger: Logger) {
@@ -29,7 +29,7 @@ export function errorMiddleware(logger: Logger) {
           requestId: requestId,
           details: err.issues.map((issue) => {
             return {
-              path: issue.path.join(","),
+              path: issue.path.join("."),
               message: issue.message,
             };
           }),
@@ -65,4 +65,28 @@ export function notFoundHandler(
   next: NextFunction,
 ) {
   next(new NotFoundError());
+}
+
+export function translateBodyParserError(
+  err: unknown,
+  _req: Request,
+  _res: Response,
+  next: NextFunction,
+) {
+  const isParseError = isBodyParseError(err);
+
+  if (isParseError) {
+    return next(new BadRequestError());
+  }
+
+  next(err);
+}
+
+function isBodyParseError(err: unknown): err is Error & { type: string } {
+  return (
+    typeof err === "object" &&
+    err !== null &&
+    "type" in err &&
+    err.type === "entity.parse.failed"
+  );
 }

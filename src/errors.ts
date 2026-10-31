@@ -21,3 +21,9 @@ export class ValidationError extends AppError {
     super("Validation error", 400, "VALIDATION_ERROR");
   }
 }
+
+export class BadRequestError extends AppError {
+  constructor() {
+    super("Bad request error", 400, "BAD_REQUEST");
+  }
+}

@@ -1,5 +1,10 @@
 import { expect, test } from "vitest";
-import { AppError, NotFoundError, ValidationError } from "../errors.js";
+import {
+  AppError,
+  BadRequestError,
+  NotFoundError,
+  ValidationError,
+} from "../errors.js";
 
 test("NotFoundError is an instance of AppError and Error", () => {
   const error = new NotFoundError();
@@ -17,4 +22,13 @@ test("ValidationError is an instance of AppError and Error", () => {
   expect(error.name).toBe("ValidationError");
   expect(error.statusCode).toBe(400);
   expect(error.code).toBe("VALIDATION_ERROR");
+});
+
+test("BadRequesetError is an instance of AppError and Error", () => {
+  const error = new BadRequestError();
+  expect(error).instanceOf(AppError);
+  expect(error).instanceOf(Error);
+  expect(error.name).toBe("BadRequestError");
+  expect(error.statusCode).toBe(400);
+  expect(error.code).toBe("BAD_REQUEST");
 });
