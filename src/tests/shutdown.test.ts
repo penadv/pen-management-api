@@ -39,7 +39,7 @@ test("Exits with 0 after closing the server and the pool", async () => {
 
   release();
   await done;
-  
+
   expect(exit).toHaveBeenCalled();
   expect(exit).toHaveBeenCalledWith(0);
 });
