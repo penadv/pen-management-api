@@ -8,7 +8,7 @@ import { loadConfig } from "../config.js";
 
 test("GET /health/db returns 200 when the database is reachable", async () => {
   const { app, pool } = buildApp(
-    "postgresql://admin:admin@localhost:5432/test",
+    process.env.DATABASE_URL ?? "postgresql://admin:admin@localhost:5432/test",
   );
   try {
     const response = await request(app).get("/health/db");
@@ -35,7 +35,7 @@ function buildApp(databaseUrl: string) {
   const { logger } = createFakeLogger();
   const env = loadConfig({
     NODE_ENV: "test",
-    DATABASE_URL: process.env.DATABASE_URL ?? databaseUrl,
+    DATABASE_URL: databaseUrl,
   });
   const pool = createPool(env, logger);
   const healthRepo = new HealthRepository(pool);
