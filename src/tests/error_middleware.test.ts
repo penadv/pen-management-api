@@ -8,8 +8,8 @@ import {
   translateBodyParserError,
 } from "../middleware/errors.js";
 import { NotFoundError } from "../errors.js";
-import pino from "pino";
 import { loggerMiddleware } from "../middleware/loggerMiddleware.js";
+import { createFakeLogger } from "./test_helper.js";
 
 test("Returns 404 in the error shape for an unmatched route", async () => {
   const { app } = buildTestApp();
@@ -85,8 +85,7 @@ test("The requestId in an error body equals the x-request-id header and the log"
 });
 
 function buildTestApp() {
-  const lines: string[] = [];
-  const logger = pino({ level: "info" }, { write: (line) => lines.push(line) });
+  const { logger, lines } = createFakeLogger();
 
   const app = express();
 

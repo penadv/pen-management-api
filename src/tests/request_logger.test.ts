@@ -1,8 +1,8 @@
 import { test, expect } from "vitest";
 import express from "express";
 import request from "supertest";
-import pino from "pino";
 import { loggerMiddleware } from "../middleware/loggerMiddleware.js";
+import { createFakeLogger } from "./test_helper.js";
 
 test("The ID is generated when the client sends none", async () => {
   const { app } = buildTestApp();
@@ -32,8 +32,7 @@ test("One log line is written, with the right fields", async () => {
 });
 
 function buildTestApp() {
-  const lines: string[] = [];
-  const logger = pino({ level: "info" }, { write: (line) => lines.push(line) });
+  const { logger, lines } = createFakeLogger();
 
   const app = express();
   app.use(loggerMiddleware(logger));
