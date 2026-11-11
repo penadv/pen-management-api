@@ -35,7 +35,7 @@ function buildApp(databaseUrl: string) {
   const { logger } = createFakeLogger();
   const env = loadConfig({
     NODE_ENV: "test",
-    DATABASE_URL: databaseUrl,
+    DATABASE_URL: process.env.DATABASE_URL ?? databaseUrl,
   });
   const pool = createPool(env, logger);
   const healthRepo = new HealthRepository(pool);
