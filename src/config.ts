@@ -17,6 +17,16 @@ const envSchema = z.object({
   LOG_LEVEL: z
     .enum(["fatal", "error", "warn", "info", "debug", "trace", "silent"])
     .default("info"),
+  DATABASE_URL: z
+    .string()
+    .min(1, "Database URL is required")
+    .refine(
+      (val) => val.startsWith("postgres://") || val.startsWith("postgresql://"),
+      {
+        message:
+          "Database URL must begin with 'postgres://' or 'postgresql://'",
+      },
+    ),
 });
 
 export type Config = z.infer<typeof envSchema>;

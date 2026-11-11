@@ -1,12 +1,13 @@
 import { expect, test } from "vitest";
 import request from "supertest";
 import createApp from "../app.js";
-import pino from "pino";
+import type { HealthChecker } from "../repository/HealthRepository.js";
+import { createFakeLogger } from "./test_helper.js";
 
 test("The real app answers an unknown route with a 404 in the error shape", async () => {
-  const lines: string[] = [];
-  const logger = pino({ level: "info" }, { write: (line) => lines.push(line) });
-  const app = createApp(logger);
+  const { logger, lines } = createFakeLogger();
+  const fakeRepo: HealthChecker = { ping: async () => {} };
+  const app = createApp(logger, fakeRepo);
   const response = await request(app).get("/no-such-route");
   expect(lines.length).toBeGreaterThan(0);
   expect(response.body.error.code).toBe("NOT_FOUND");

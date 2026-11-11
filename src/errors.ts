@@ -27,3 +27,9 @@ export class BadRequestError extends AppError {
     super("Bad request error", 400, "BAD_REQUEST");
   }
 }
+
+export class ServiceUnavailableError extends AppError {
+  constructor() {
+    super("DB not available", 503, "DB_UNAVAILABLE");
+  }
+}
