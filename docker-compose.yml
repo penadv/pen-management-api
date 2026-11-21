@@ -15,5 +15,12 @@ services:
       timeout: 3s
       retries: 5
       start_period: 10s
+  api:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://admin:admin@db:5432/test
 volumes:
   db_data:
