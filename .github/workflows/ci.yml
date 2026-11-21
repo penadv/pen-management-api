@@ -44,3 +44,12 @@ jobs:
       - run: npm run test:integration
         env:
           DATABASE_URL: postgres://admin:admin@localhost:5432/test
+  api_check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -t api .
+      - run: docker run -d --name api -p 3000:3000 -e DATABASE_URL=postgresql://dummy:dummy@localhost:5432/dummy api
+      - run: curl --fail --retry 10 --retry-delay 1 --retry-connrefused http://localhost:3000/health
+      - if: failure()
+        run: docker logs api
