@@ -1,0 +1,5842 @@
+[
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "api-root",
+    "pagination": null,
+    "path": "/api/v1/",
+    "permissions": [
+      "AllowAny"
+    ],
+    "public": true,
+    "view": "rest_framework.routers.APIRootView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "api-root",
+    "pagination": null,
+    "path": "/api/v1/",
+    "permissions": [
+      "AllowAny"
+    ],
+    "public": true,
+    "view": "rest_framework.routers.APIRootView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "activitylog-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/activity-logs.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.ActivityLogViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "activitylog-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/activity-logs/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.ActivityLogViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "activitylog-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/activity-logs/<pk>.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.ActivityLogViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "activitylog-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/activity-logs/<pk>/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.ActivityLogViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "admin-orders-list",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/admin-orders",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.adminLogSheetview.AdminOrdersLogSheetListCreateAPIView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "admin-orders-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/admin-orders/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.adminLogSheetview.AdminOrdersLogSheetRetrieveUpdateDestroyAPIView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "admin-orders-export",
+    "pagination": null,
+    "path": "/api/v1/admin-orders/export-csv",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.exports.AdminOrdersLogSheetExportCSVView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "api-root",
+    "pagination": null,
+    "path": "/api/v1/archive/",
+    "permissions": [
+      "AllowAny"
+    ],
+    "public": true,
+    "view": "rest_framework.routers.APIRootView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "oldinvoice-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/archive/old-invoices.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "archive.views.OldInvoiceViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "oldinvoice-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/archive/old-invoices/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "archive.views.OldInvoiceViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "oldinvoice-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/archive/old-invoices/<pk>.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "archive.views.OldInvoiceViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "oldinvoice-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/archive/old-invoices/<pk>/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "archive.views.OldInvoiceViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "oldreceiptvoucher-list",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/archive/old-receipts.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "archive.views.OldReceiptVoucherViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "oldreceiptvoucher-list",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/archive/old-receipts/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "archive.views.OldReceiptVoucherViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "oldreceiptvoucher-detail",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/archive/old-receipts/<pk>.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "archive.views.OldReceiptVoucherViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "oldreceiptvoucher-detail",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/archive/old-receipts/<pk>/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "archive.views.OldReceiptVoucherViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "oldinvoicetrucker-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/archive/oldinvoicetrucker.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "archive.views.OldInvoiceTruckerViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "oldinvoicetrucker-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/archive/oldinvoicetrucker/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "archive.views.OldInvoiceTruckerViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "oldinvoicetrucker-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/archive/oldinvoicetrucker/<pk>.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "archive.views.OldInvoiceTruckerViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "oldinvoicetrucker-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/archive/oldinvoicetrucker/<pk>/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "archive.views.OldInvoiceTruckerViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "artwork-designer-version-list-create",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/artwork-designer-versions",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.ArtworkDesignerVersionListCreateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "GET"
+    ],
+    "name": "artwork-designer-version-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/artwork-designer-versions/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.ArtworkDesignerVersionDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": true,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "artwork-list-create",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/artworks",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.ArtworkListCreateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "artwork-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/artworks/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.ArtworkDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "artwork-approve",
+    "pagination": null,
+    "path": "/api/v1/artworks/<int:pk>/approve",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.ArtworkApproveView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "artwork-comments",
+    "pagination": null,
+    "path": "/api/v1/artworks/<int:pk>/comments",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.artwork_discussion.ArtworkCommentView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "artwork-customer-files",
+    "pagination": null,
+    "path": "/api/v1/artworks/<int:pk>/customer-files",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.ArtworkCustomerFilesView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE"
+    ],
+    "name": "artwork-customer-file-detail",
+    "pagination": null,
+    "path": "/api/v1/artworks/<int:pk>/customer-files/<int:file_id>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.ArtworkCustomerFileDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "artwork-customer-response",
+    "pagination": null,
+    "path": "/api/v1/artworks/<int:pk>/customer-response",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.ArtworkCustomerResponseView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "artwork-new-revision",
+    "pagination": null,
+    "path": "/api/v1/artworks/<int:pk>/new-revision",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.ArtworkNewRevisionView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "artwork-select-version",
+    "pagination": null,
+    "path": "/api/v1/artworks/<int:pk>/select-version",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.ArtworkSelectVersionView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "artwork-send-back",
+    "pagination": null,
+    "path": "/api/v1/artworks/<int:pk>/send-back",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.ArtworkSendBackView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "artwork-send-to-customer",
+    "pagination": null,
+    "path": "/api/v1/artworks/<int:pk>/send-to-customer",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.ArtworkSendToCustomerView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "artwork-share-link",
+    "pagination": null,
+    "path": "/api/v1/artworks/<int:pk>/share-link",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.artwork_discussion.ArtworkShareLinkView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "artwork-submit-for-review",
+    "pagination": null,
+    "path": "/api/v1/artworks/<int:pk>/submit-for-review",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.ArtworkSubmitForReviewView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "artwork-assignable-users",
+    "pagination": null,
+    "path": "/api/v1/artworks/assignable-users",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.ArtworkAssignableUsersView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "companyinfo-list-create",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/auth/company-info",
+    "permissions": [
+      "IsAuthenticatedOrReadOnly"
+    ],
+    "public": false,
+    "view": "account.views.CompanyInfoListCreateAPIView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "companyinfo-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/auth/company-info/<int:pk>",
+    "permissions": [
+      "IsAuthenticatedOrReadOnly"
+    ],
+    "public": false,
+    "view": "account.views.CompanyInfoRetrieveUpdateDestroyAPIView"
+  },
+  {
+    "authentication": [],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "login",
+    "pagination": null,
+    "path": "/api/v1/auth/login",
+    "permissions": [
+      "AllowAny"
+    ],
+    "public": true,
+    "view": "account.views.LoginView"
+  },
+  {
+    "authentication": [],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "token_refresh",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/auth/refresh",
+    "permissions": [
+      "AllowAny"
+    ],
+    "public": true,
+    "view": "account.views.CustomTokenRefreshView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "register",
+    "pagination": null,
+    "path": "/api/v1/auth/register",
+    "permissions": [
+      "IsAuthenticated",
+      "IsAccountAdmin"
+    ],
+    "public": false,
+    "view": "account.views.RegisterView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "PATCH",
+      "PUT"
+    ],
+    "name": "user-update",
+    "pagination": null,
+    "path": "/api/v1/auth/user/update/<int:user_id>",
+    "permissions": [
+      "IsAuthenticated",
+      "IsAccountAdmin"
+    ],
+    "public": false,
+    "view": "account.views.UserUpdateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "user-list",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/auth/users",
+    "permissions": [
+      "IsAuthenticated",
+      "IsAccountAdmin"
+    ],
+    "public": false,
+    "view": "account.views.UserListView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "user-detail",
+    "pagination": null,
+    "path": "/api/v1/auth/users/<int:user_id>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "account.views.UserDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE"
+    ],
+    "name": "user-delete",
+    "pagination": null,
+    "path": "/api/v1/auth/users/delete/<int:user_id>",
+    "permissions": [
+      "IsAuthenticated",
+      "IsAccountAdmin"
+    ],
+    "public": false,
+    "view": "account.views.UserDeleteView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "user-directory",
+    "pagination": null,
+    "path": "/api/v1/auth/users/directory",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "account.views.UserDirectoryView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "PATCH"
+    ],
+    "name": "user-restore",
+    "pagination": null,
+    "path": "/api/v1/auth/users/restore/<int:user_id>",
+    "permissions": [
+      "IsAuthenticated",
+      "IsAccountAdmin"
+    ],
+    "public": false,
+    "view": "account.views.UserRestoreView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "boardmember-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/board-members.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.BoardMemberViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "boardmember-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/board-members/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.BoardMemberViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "boardmember-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/board-members/<pk>.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.BoardMemberViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "boardmember-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/board-members/<pk>/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.BoardMemberViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "board-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/boards.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.BoardViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "board-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/boards/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.BoardViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "board-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/boards/<pk>.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.BoardViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "board-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/boards/<pk>/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.BoardViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "customer-notifications",
+    "pagination": null,
+    "path": "/api/v1/customer-notifications",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "notifications.views.CustomerNotificationListCreateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "PATCH"
+    ],
+    "name": "customer-notification",
+    "pagination": null,
+    "path": "/api/v1/customer-notifications/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "notifications.views.CustomerNotificationDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "customer-notification-cancel",
+    "pagination": null,
+    "path": "/api/v1/customer-notifications/<int:pk>/cancel",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "notifications.views.CustomerNotificationCancelView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "customer-notification-email",
+    "pagination": null,
+    "path": "/api/v1/customer-notifications/<int:pk>/email",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "notifications.views.CustomerNotificationEmailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "customer-notification-sent",
+    "pagination": null,
+    "path": "/api/v1/customer-notifications/<int:pk>/sent",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "notifications.views.CustomerNotificationSentView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "customer-notification-options",
+    "pagination": null,
+    "path": "/api/v1/customer-notifications/options",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "notifications.views.CustomerNotificationOptionsView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "customer-list-create",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/customers",
+    "permissions": [
+      "IsAuthenticated",
+      "NotProcurement"
+    ],
+    "public": false,
+    "view": "sells.views.CustomerListCreateAPIView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "customer-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/customers/<int:serial>",
+    "permissions": [
+      "IsAuthenticated",
+      "NotProcurement"
+    ],
+    "public": false,
+    "view": "sells.views.CustomerRetrieveUpdateDestroyAPIView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "customer-import",
+    "pagination": null,
+    "path": "/api/v1/customers/import",
+    "permissions": [
+      "AllowAny"
+    ],
+    "public": true,
+    "view": "sells.views.CustomerImportAPIView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "dailypettycash-list",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/daily-petty-cash.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.DailyPettyCashViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "dailypettycash-list",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/daily-petty-cash/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.DailyPettyCashViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "dailypettycash-detail",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/daily-petty-cash/<pk>.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.DailyPettyCashViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "dailypettycash-detail",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/daily-petty-cash/<pk>/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.DailyPettyCashViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "POST"
+    ],
+    "name": "dailypettycash-add-transaction",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/daily-petty-cash/<pk>/add_transaction.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.DailyPettyCashViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "POST"
+    ],
+    "name": "dailypettycash-add-transaction",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/daily-petty-cash/<pk>/add_transaction/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.DailyPettyCashViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "POST"
+    ],
+    "name": "dailypettycash-close-day",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/daily-petty-cash/<pk>/close_day.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.DailyPettyCashViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "POST"
+    ],
+    "name": "dailypettycash-close-day",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/daily-petty-cash/<pk>/close_day/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.DailyPettyCashViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET"
+    ],
+    "name": "dailypettycash-current-balance",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/daily-petty-cash/current_balance.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.DailyPettyCashViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET"
+    ],
+    "name": "dailypettycash-current-balance",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/daily-petty-cash/current_balance/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.DailyPettyCashViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET"
+    ],
+    "name": "dailypettycash-monthly-summary",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/daily-petty-cash/monthly_summary.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.DailyPettyCashViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET"
+    ],
+    "name": "dailypettycash-monthly-summary",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/daily-petty-cash/monthly_summary/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.DailyPettyCashViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "daily-task-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/daily-tasks.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.DailyTaskViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "daily-task-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/daily-tasks/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.DailyTaskViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "daily-task-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/daily-tasks/<pk>.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.DailyTaskViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "daily-task-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/daily-tasks/<pk>/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.DailyTaskViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "api-root",
+    "pagination": null,
+    "path": "/api/v1/dashboard/",
+    "permissions": [
+      "AllowAny"
+    ],
+    "public": true,
+    "view": "rest_framework.routers.APIRootView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "ceo-dashboard",
+    "pagination": null,
+    "path": "/api/v1/dashboard/ceo/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "dashboard.views.CeoDashboardView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "emailtemplate-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/dashboard/email-templates.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "dashboard.views.EmailTemplateViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "emailtemplate-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/dashboard/email-templates/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "dashboard.views.EmailTemplateViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "emailtemplate-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/dashboard/email-templates/<pk>.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "dashboard.views.EmailTemplateViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "emailtemplate-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/dashboard/email-templates/<pk>/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "dashboard.views.EmailTemplateViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "governance",
+    "pagination": null,
+    "path": "/api/v1/dashboard/governance/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "dashboard.views.GovernanceView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "low-stock",
+    "pagination": null,
+    "path": "/api/v1/dashboard/low-stock/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "dashboard.views.LowStockView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "my-work",
+    "pagination": null,
+    "path": "/api/v1/dashboard/my-work/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "dashboard.views.MyWorkView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "order-control",
+    "pagination": null,
+    "path": "/api/v1/dashboard/order-control/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "dashboard.views.OrderControlListView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "order-control-detail",
+    "pagination": null,
+    "path": "/api/v1/dashboard/order-control/<int:serial>/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "dashboard.views.OrderControlDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "payments-to-collect",
+    "pagination": null,
+    "path": "/api/v1/dashboard/payments-to-collect/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "dashboard.views.PaymentsToCollectView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "pending-approvals",
+    "pagination": null,
+    "path": "/api/v1/dashboard/pending-approvals/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "dashboard.views.PendingApprovalsView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "send-email-template",
+    "pagination": null,
+    "path": "/api/v1/dashboard/send-email/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "dashboard.views.SendEmailHTMLAPIView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "today-stats",
+    "pagination": null,
+    "path": "/api/v1/dashboard/today-stats/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "dashboard.views.TodayStatsAPIView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "top-products",
+    "pagination": null,
+    "path": "/api/v1/dashboard/top-products/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "dashboard.views.TopInvoiceProductsView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "financial-orders-list",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/financial-orders",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.finacialLogSheetview.FinancialOrdersLogSheetListCreateAPIView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "financial-orders-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/financial-orders/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.finacialLogSheetview.FinancialOrdersLogSheetRetrieveUpdateDestroyAPIView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "financial-orders-export",
+    "pagination": null,
+    "path": "/api/v1/financial-orders/export-csv",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.exports.FinancialOrdersLogSheetExportCSVView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "hr-attendance-import",
+    "pagination": null,
+    "path": "/api/v1/hr/attendance-import",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.views.AttendanceImportView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "PUT"
+    ],
+    "name": "hr-daily-report",
+    "pagination": null,
+    "path": "/api/v1/hr/daily-report",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.views.DailyReportView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "hr-daily-reports",
+    "pagination": null,
+    "path": "/api/v1/hr/daily-reports",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.views.DailyReportListView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "hr-daily-report-rate",
+    "pagination": null,
+    "path": "/api/v1/hr/daily-reports/<int:pk>/rate",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.views.DailyReportRateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "hr-employee-list",
+    "pagination": null,
+    "path": "/api/v1/hr/employees",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.views.EmployeeListView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "PATCH"
+    ],
+    "name": "hr-employee-detail",
+    "pagination": null,
+    "path": "/api/v1/hr/employees/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.views.EmployeeDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "hr-employee-documents",
+    "pagination": null,
+    "path": "/api/v1/hr/employees/<int:pk>/documents",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.views.EmployeeDocumentListView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "GET"
+    ],
+    "name": "hr-employee-document",
+    "pagination": null,
+    "path": "/api/v1/hr/employees/<int:pk>/documents/<int:doc_id>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.views.EmployeeDocumentDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "PATCH"
+    ],
+    "name": "hr-employee-personal",
+    "pagination": null,
+    "path": "/api/v1/hr/employees/<int:pk>/personal",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.views.EmployeePersonalView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "hr-employee-profile",
+    "pagination": null,
+    "path": "/api/v1/hr/employees/<str:pk>/profile",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.views.EmployeeProfileView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "hr-leave-types",
+    "pagination": null,
+    "path": "/api/v1/hr/leave-types",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.views.LeaveTypeView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "PATCH"
+    ],
+    "name": "hr-leave-type-detail",
+    "pagination": null,
+    "path": "/api/v1/hr/leave-types/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.views.LeaveTypeDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "hr-leaves",
+    "pagination": null,
+    "path": "/api/v1/hr/leaves",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.views.LeaveListView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "hr-leave-decide",
+    "pagination": null,
+    "path": "/api/v1/hr/leaves/<int:pk>/decide",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.views.LeaveDecisionView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "hr-performance",
+    "pagination": null,
+    "path": "/api/v1/hr/performance",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.views.PerformanceView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "hr-report",
+    "pagination": null,
+    "path": "/api/v1/hr/report",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.views.MonthlyReportView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "PUT"
+    ],
+    "name": "hr-rules",
+    "pagination": null,
+    "path": "/api/v1/hr/rules",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.views.WorkRulesView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "hr-task-schedules",
+    "pagination": null,
+    "path": "/api/v1/hr/task-schedules",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.task_views.TaskScheduleListView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "PATCH"
+    ],
+    "name": "hr-task-schedule",
+    "pagination": null,
+    "path": "/api/v1/hr/task-schedules/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.task_views.TaskScheduleDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "hr-tasks",
+    "pagination": null,
+    "path": "/api/v1/hr/tasks",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.task_views.TaskListView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "PATCH"
+    ],
+    "name": "hr-task",
+    "pagination": null,
+    "path": "/api/v1/hr/tasks/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.task_views.TaskDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "hr-task-comments",
+    "pagination": null,
+    "path": "/api/v1/hr/tasks/<int:pk>/comments",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.task_views.TaskCommentView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "hr-task-files",
+    "pagination": null,
+    "path": "/api/v1/hr/tasks/<int:pk>/files",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.task_views.TaskFileListView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "GET"
+    ],
+    "name": "hr-task-file",
+    "pagination": null,
+    "path": "/api/v1/hr/tasks/<int:pk>/files/<int:file_id>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.task_views.TaskFileDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "PUT"
+    ],
+    "name": "hr-timesheet",
+    "pagination": null,
+    "path": "/api/v1/hr/timesheet",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.views.TimesheetView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "hr-timesheet-verify",
+    "pagination": null,
+    "path": "/api/v1/hr/timesheet/verify",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "hr.views.TimesheetVerifyView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "inventory-balances",
+    "pagination": null,
+    "path": "/api/v1/inventory/balances",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.ProductSearchView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "inventory-claims",
+    "pagination": null,
+    "path": "/api/v1/inventory/claims",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.ClaimListCreateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "PATCH"
+    ],
+    "name": "inventory-claim",
+    "pagination": null,
+    "path": "/api/v1/inventory/claims/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.ClaimDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "inventory-claim-resolve",
+    "pagination": null,
+    "path": "/api/v1/inventory/claims/<int:pk>/resolve",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.ClaimResolveView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "inventory-delivery-notes",
+    "pagination": null,
+    "path": "/api/v1/inventory/delivery-notes",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.DeliveryNoteListCreateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "inventory-delivery-note",
+    "pagination": null,
+    "path": "/api/v1/inventory/delivery-notes/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.DeliveryNoteDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "inventory-pod",
+    "pagination": null,
+    "path": "/api/v1/inventory/delivery-notes/<int:pk>/pod",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.ProofOfDeliveryView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "inventory-goods-receipts",
+    "pagination": null,
+    "path": "/api/v1/inventory/goods-receipts",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.GoodsReceiptView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "inventory-movements",
+    "pagination": null,
+    "path": "/api/v1/inventory/movements",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.StockMovementListView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "inventory-movement-reverse",
+    "pagination": null,
+    "path": "/api/v1/inventory/movements/<int:pk>/reverse",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.MovementReverseView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "inventory-orders",
+    "pagination": null,
+    "path": "/api/v1/inventory/orders",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.InventoryOrdersView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "inventory-order-detail",
+    "pagination": null,
+    "path": "/api/v1/inventory/orders/<int:serial>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.InventoryOrderDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "inventory-production-movements",
+    "pagination": null,
+    "path": "/api/v1/inventory/production-movements",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.ProductionMovementView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "inventory-receivable-pos",
+    "pagination": null,
+    "path": "/api/v1/inventory/receivable-pos",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.ReceivablePOsView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "inventory-reservations",
+    "pagination": null,
+    "path": "/api/v1/inventory/reservations",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.ReservationView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "inventory-reservation-release",
+    "pagination": null,
+    "path": "/api/v1/inventory/reservations/<int:pk>/release",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.ReservationReleaseView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "inventory-stock",
+    "pagination": null,
+    "path": "/api/v1/inventory/stock",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.StockOverviewView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "inventory-stock-counts",
+    "pagination": null,
+    "path": "/api/v1/inventory/stock-counts",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.StockCountListCreateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "PATCH"
+    ],
+    "name": "inventory-stock-count",
+    "pagination": null,
+    "path": "/api/v1/inventory/stock-counts/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.StockCountDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "inventory-stock-count-approve",
+    "pagination": null,
+    "path": "/api/v1/inventory/stock-counts/<int:pk>/approve",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.StockCountApproveView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "inventory-transfers",
+    "pagination": null,
+    "path": "/api/v1/inventory/transfers",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.TransferView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "inventory-warehouses",
+    "pagination": null,
+    "path": "/api/v1/inventory/warehouses",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "warehouse.views.WarehouseListView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "invoice-item-list-create",
+    "pagination": null,
+    "path": "/api/v1/invoice-items",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.InvoiceItemListCreateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "invoice-tracker-list-create",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/invoice-trackers",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.InvoiceTrackerListCreateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "invoice-tracker-retrieve-update-destroy",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/invoice-trackers/<int:serial>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.InvoiceTrackerRetrieveUpdateDestroyView"
+  },
+  {
+    "authentication": null,
+    "dynamic_permissions": false,
+    "kind": "other",
+    "methods": [],
+    "name": "generate_pdf_invoice",
+    "pagination": null,
+    "path": "/api/v1/invoice/generate-pdf/<int:invoice_id>",
+    "permissions": null,
+    "public": null,
+    "view": "sells.views.generate_pdf_invoice"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "invoice-list-create",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/invoices",
+    "permissions": [
+      "IsAuthenticated",
+      "NotProcurement"
+    ],
+    "public": false,
+    "view": "sells.views.InvoiceListCreateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PUT"
+    ],
+    "name": "invoice-detail",
+    "pagination": null,
+    "path": "/api/v1/invoices/<int:pk>",
+    "permissions": [
+      "IsAuthenticated",
+      "NotProcurement"
+    ],
+    "public": false,
+    "view": "sells.views.InvoiceDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "invoice-approve",
+    "pagination": null,
+    "path": "/api/v1/invoices/<int:pk>/approve",
+    "permissions": [
+      "IsAuthenticated",
+      "HasWorkflowPermission"
+    ],
+    "public": false,
+    "view": "sells.views.InvoiceApproveView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "invoice-close",
+    "pagination": null,
+    "path": "/api/v1/invoices/<int:pk>/close",
+    "permissions": [
+      "IsAuthenticated",
+      "HasWorkflowPermission"
+    ],
+    "public": false,
+    "view": "sells.views.CloseInvoiceView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "invoice-confirm-payment",
+    "pagination": null,
+    "path": "/api/v1/invoices/<int:pk>/confirm-payment",
+    "permissions": [
+      "IsAuthenticated",
+      "HasWorkflowPermission"
+    ],
+    "public": false,
+    "view": "sells.views.InvoiceConfirmPaymentView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "POST"
+    ],
+    "name": "invoice-customer-po-file",
+    "pagination": null,
+    "path": "/api/v1/invoices/<int:pk>/customer-po-file",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.invoice_send.InvoiceCustomerPoFileView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "invoice-issue",
+    "pagination": null,
+    "path": "/api/v1/invoices/<int:pk>/issue",
+    "permissions": [
+      "IsAuthenticated",
+      "HasWorkflowPermission"
+    ],
+    "public": false,
+    "view": "sells.views.InvoiceIssueView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "invoice-restore",
+    "pagination": null,
+    "path": "/api/v1/invoices/<int:pk>/restore",
+    "permissions": [
+      "IsAuthenticated",
+      "NotProcurement"
+    ],
+    "public": false,
+    "view": "sells.views.InvoiceRestoreView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "invoice-send",
+    "pagination": null,
+    "path": "/api/v1/invoices/<int:pk>/send",
+    "permissions": [
+      "IsAuthenticated",
+      "HasWorkflowPermission"
+    ],
+    "public": false,
+    "view": "sells.invoice_send.InvoiceSendView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "invoice-share-link",
+    "pagination": null,
+    "path": "/api/v1/invoices/<int:pk>/share-link",
+    "permissions": [
+      "IsAuthenticated",
+      "HasWorkflowPermission"
+    ],
+    "public": false,
+    "view": "sells.invoice_send.InvoiceShareLinkView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "invoice-submit-approval",
+    "pagination": null,
+    "path": "/api/v1/invoices/<int:pk>/submit-approval",
+    "permissions": [
+      "IsAuthenticated",
+      "HasWorkflowPermission"
+    ],
+    "public": false,
+    "view": "sells.views.InvoiceSubmitApprovalView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "PATCH"
+    ],
+    "name": "invoice-workflow-update",
+    "pagination": null,
+    "path": "/api/v1/invoices/<int:pk>/workflow",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.InvoiceWorkflowUpdateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "invoice-collections",
+    "pagination": null,
+    "path": "/api/v1/invoices/collections",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.InvoiceCollectionsView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "draft_invoice_list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/invoices/drafts",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.DraftInvoiceListView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "draft_invoice_detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/invoices/drafts/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.DraftInvoiceDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "lead-list-create",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/leads",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.LeadListCreateAPIView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "lead-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/leads/<int:serial>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.LeadRetrieveUpdateDestroyAPIView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "list-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/lists.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.ListViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "list-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/lists/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.ListViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "list-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/lists/<pk>.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.ListViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "list-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/lists/<pk>/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.ListViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "notifications",
+    "pagination": null,
+    "path": "/api/v1/notifications",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "notifications.views.NotificationListView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "notifications-read",
+    "pagination": null,
+    "path": "/api/v1/notifications/read",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "notifications.views.NotificationReadView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "notifications-unread",
+    "pagination": null,
+    "path": "/api/v1/notifications/unread-count",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "notifications.views.NotificationUnreadCountView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "order-tracker-list",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/order-tracker",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.OrderTrackerListView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "order-tracker-timeline",
+    "pagination": null,
+    "path": "/api/v1/order-tracker/<int:pk>/timeline",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.OrderTrackerTimelineView"
+  },
+  {
+    "authentication": [],
+    "dynamic_permissions": false,
+    "kind": "function",
+    "methods": [
+      "GET"
+    ],
+    "name": "org-data",
+    "pagination": null,
+    "path": "/api/v1/org-data/",
+    "permissions": [
+      "AllowAny"
+    ],
+    "public": true,
+    "view": "penmanagement.views.org_data"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "voucher-list",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/payment-vouchers.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.paymentStatementVoucher.PaymentStatementVoucherViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "voucher-list",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/payment-vouchers/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.paymentStatementVoucher.PaymentStatementVoucherViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "voucher-detail",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/payment-vouchers/<serial>.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.paymentStatementVoucher.PaymentStatementVoucherViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "voucher-detail",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/payment-vouchers/<serial>/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.paymentStatementVoucher.PaymentStatementVoucherViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET"
+    ],
+    "name": "voucher-totals",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/payment-vouchers/totals.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.paymentStatementVoucher.PaymentStatementVoucherViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET"
+    ],
+    "name": "voucher-totals",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/payment-vouchers/totals/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.paymentStatementVoucher.PaymentStatementVoucherViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "pettycash-list-create",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/petty-cash",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.prettyCashView.PettyCashListCreateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "pettycash-total",
+    "pagination": null,
+    "path": "/api/v1/petty-cash-total",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.prettyCashView.PettyCashTotalAPIView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "pettycash-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/petty-cash/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.prettyCashView.PettyCashRetrieveUpdateDestroyView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "PATCH"
+    ],
+    "name": "production-box-detail",
+    "pagination": null,
+    "path": "/api/v1/production-boxes/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "production.views.ProductionBoxDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "production-record-list",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/production-records",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "production.views.ProductionRecordListView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "production-record-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/production-records/<int:pk>",
+    "permissions": [
+      "IsAuthenticated",
+      "WorkflowRoleGate"
+    ],
+    "public": false,
+    "view": "production.views.ProductionRecordDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "production-record-action",
+    "pagination": null,
+    "path": "/api/v1/production-records/<int:pk>/action",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "production.views.ProductionActionView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "production-record-boxes",
+    "pagination": null,
+    "path": "/api/v1/production-records/<int:pk>/boxes",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "production.views.ProductionBoxesView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "production-record-qc",
+    "pagination": null,
+    "path": "/api/v1/production-records/<int:pk>/qc",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "production.views.ProductionQCView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "production-record-release",
+    "pagination": null,
+    "path": "/api/v1/production-records/<int:pk>/release",
+    "permissions": [
+      "IsAuthenticated",
+      "HasWorkflowPermission"
+    ],
+    "public": false,
+    "view": "production.views.ProductionReleaseView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "production-record-shipments",
+    "pagination": null,
+    "path": "/api/v1/production-records/<int:pk>/shipments",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "production.views.ProductionShipmentsView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "production-record-tracking-link",
+    "pagination": null,
+    "path": "/api/v1/production-records/<int:pk>/tracking-link",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "production.views.TrackingLinkView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "production-record-tracking-link-send",
+    "pagination": null,
+    "path": "/api/v1/production-records/<int:pk>/tracking-link/send",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "production.views.TrackingLinkSendView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "PATCH"
+    ],
+    "name": "production-shipment-detail",
+    "pagination": null,
+    "path": "/api/v1/production-shipments/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "production.views.ShipmentDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "production-shipment-events",
+    "pagination": null,
+    "path": "/api/v1/production-shipments/<int:pk>/events",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "production.views.ShipmentEventView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "production-shipment-receive",
+    "pagination": null,
+    "path": "/api/v1/production-shipments/<int:pk>/receive",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "production.views.ShipmentReceiveView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "product-list-create",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/products",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.ProductListCreateAPIView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "product-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/products/<int:serial>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.ProductRetrieveUpdateDestroyAPIView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "product-bulk-import",
+    "pagination": null,
+    "path": "/api/v1/products/bulk-import",
+    "permissions": [
+      "AllowAny"
+    ],
+    "public": true,
+    "view": "sells.views.ProductBulkImportAPIView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "product-import",
+    "pagination": null,
+    "path": "/api/v1/products/import",
+    "permissions": [
+      "AllowAny"
+    ],
+    "public": true,
+    "view": "sells.views.ProductImportAPIView"
+  },
+  {
+    "authentication": [],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "public-artwork",
+    "pagination": null,
+    "path": "/api/v1/public/artworks/<str:token>",
+    "permissions": [
+      "AllowAny"
+    ],
+    "public": true,
+    "view": "sells.artwork_discussion.PublicArtworkView"
+  },
+  {
+    "authentication": [],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "public-artwork-approve",
+    "pagination": null,
+    "path": "/api/v1/public/artworks/<str:token>/approve",
+    "permissions": [
+      "AllowAny"
+    ],
+    "public": true,
+    "view": "sells.artwork_discussion.PublicArtworkApproveView"
+  },
+  {
+    "authentication": [],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "public-invoice",
+    "pagination": null,
+    "path": "/api/v1/public/invoices/<str:token>",
+    "permissions": [
+      "AllowAny"
+    ],
+    "public": true,
+    "view": "sells.invoice_send.PublicInvoiceView"
+  },
+  {
+    "authentication": [],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "public-quotation",
+    "pagination": null,
+    "path": "/api/v1/public/quotations/<str:token>",
+    "permissions": [
+      "AllowAny"
+    ],
+    "public": true,
+    "view": "sells.invoice_send.PublicQuotationView"
+  },
+  {
+    "authentication": [],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "public-quotation-approve",
+    "pagination": null,
+    "path": "/api/v1/public/quotations/<str:token>/approve",
+    "permissions": [
+      "AllowAny"
+    ],
+    "public": true,
+    "view": "sells.invoice_send.PublicQuotationApproveView"
+  },
+  {
+    "authentication": [],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "public-quotation-qr",
+    "pagination": null,
+    "path": "/api/v1/public/quotations/<str:token>/qr",
+    "permissions": [
+      "AllowAny"
+    ],
+    "public": true,
+    "view": "sells.invoice_send.PublicQuotationQRView"
+  },
+  {
+    "authentication": [],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "public-tracking",
+    "pagination": null,
+    "path": "/api/v1/public/track/<str:token>",
+    "permissions": [
+      "AllowAny"
+    ],
+    "public": true,
+    "view": "production.views.PublicTrackingView"
+  },
+  {
+    "authentication": [],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "public-tracking-confirm",
+    "pagination": null,
+    "path": "/api/v1/public/track/<str:token>/confirm-receipt",
+    "permissions": [
+      "AllowAny"
+    ],
+    "public": true,
+    "view": "production.views.PublicReceiptConfirmView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": true,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "purchase-order-list-create",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/purchase-orders",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "procurement.views.PurchaseOrderListCreateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "purchase-order-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/purchase-orders/<int:pk>",
+    "permissions": [
+      "IsAuthenticated",
+      "WorkflowRoleGate"
+    ],
+    "public": false,
+    "view": "procurement.views.PurchaseOrderDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "purchase-order-advance",
+    "pagination": null,
+    "path": "/api/v1/purchase-orders/<int:pk>/advance",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "procurement.views.PurchaseOrderAdvanceView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "purchase-order-approve",
+    "pagination": null,
+    "path": "/api/v1/purchase-orders/<int:pk>/approve",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "procurement.views.PurchaseOrderApproveView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "purchase-order-payment-terms",
+    "pagination": null,
+    "path": "/api/v1/purchase-orders/<int:pk>/payment-terms",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "procurement.views.PurchaseOrderPaymentTermsView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "purchase-order-quotation",
+    "pagination": null,
+    "path": "/api/v1/purchase-orders/<int:pk>/quotation",
+    "permissions": [
+      "IsAuthenticated",
+      "WorkflowRoleGate"
+    ],
+    "public": false,
+    "view": "procurement.views.PurchaseOrderQuotationView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "purchase-order-submit",
+    "pagination": null,
+    "path": "/api/v1/purchase-orders/<int:pk>/submit",
+    "permissions": [
+      "IsAuthenticated",
+      "WorkflowRoleGate"
+    ],
+    "public": false,
+    "view": "procurement.views.PurchaseOrderSubmitView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "purchase-order-order-ref",
+    "pagination": null,
+    "path": "/api/v1/purchase-orders/order-ref",
+    "permissions": [
+      "IsAuthenticated",
+      "HasWorkflowPermission"
+    ],
+    "public": false,
+    "view": "procurement.views.PurchaseOrderOrderRefView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "purchase-order-schedule-preview",
+    "pagination": null,
+    "path": "/api/v1/purchase-orders/schedule-preview",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "procurement.views.PurchaseOrderSchedulePreviewView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "quotation-item-list-create",
+    "pagination": null,
+    "path": "/api/v1/quotation-items",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.QuotationItemListCreateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "quotation-list-create",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/quotations",
+    "permissions": [
+      "IsAuthenticated",
+      "NotProcurement",
+      "WorkflowRoleGate"
+    ],
+    "public": false,
+    "view": "sells.views.QuotationListCreateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PUT"
+    ],
+    "name": "quotation-detail",
+    "pagination": null,
+    "path": "/api/v1/quotations/<int:pk>",
+    "permissions": [
+      "IsAuthenticated",
+      "NotProcurement"
+    ],
+    "public": false,
+    "view": "sells.views.QuotationDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "quotation-approve",
+    "pagination": null,
+    "path": "/api/v1/quotations/<int:pk>/approve",
+    "permissions": [
+      "IsAuthenticated",
+      "HasWorkflowPermission"
+    ],
+    "public": false,
+    "view": "sells.views.QuotationApproveView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "quotation-approve-discount",
+    "pagination": null,
+    "path": "/api/v1/quotations/<int:pk>/approve-discount",
+    "permissions": [
+      "IsAuthenticated",
+      "HasWorkflowPermission"
+    ],
+    "public": false,
+    "view": "sells.views.QuotationApproveDiscountView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "quotation-convert-to-invoice",
+    "pagination": null,
+    "path": "/api/v1/quotations/<int:pk>/convert-to-invoice",
+    "permissions": [
+      "IsAuthenticated",
+      "HasWorkflowPermission"
+    ],
+    "public": false,
+    "view": "sells.views.QuotationConvertToInvoiceView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "quotation-create-revision",
+    "pagination": null,
+    "path": "/api/v1/quotations/<int:pk>/create-revision",
+    "permissions": [
+      "IsAuthenticated",
+      "HasWorkflowPermission"
+    ],
+    "public": false,
+    "view": "sells.views.QuotationCreateRevisionView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "quotation-revision-history",
+    "pagination": null,
+    "path": "/api/v1/quotations/<int:pk>/revision-history",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.QuotationRevisionHistoryView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "function",
+    "methods": [
+      "POST"
+    ],
+    "name": "quotation-send",
+    "pagination": null,
+    "path": "/api/v1/quotations/<int:pk>/send",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.quotation_send"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "quotation-send-to-customer",
+    "pagination": null,
+    "path": "/api/v1/quotations/<int:pk>/send-to-customer",
+    "permissions": [
+      "IsAuthenticated",
+      "HasWorkflowPermission"
+    ],
+    "public": false,
+    "view": "sells.invoice_send.QuotationSendView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "quotation-share-link",
+    "pagination": null,
+    "path": "/api/v1/quotations/<int:pk>/share-link",
+    "permissions": [
+      "IsAuthenticated",
+      "HasWorkflowPermission"
+    ],
+    "public": false,
+    "view": "sells.invoice_send.QuotationShareLinkView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "PATCH"
+    ],
+    "name": "quotation-workflow-update",
+    "pagination": null,
+    "path": "/api/v1/quotations/<int:pk>/workflow",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "sells.views.QuotationWorkflowUpdateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "receipt-voucher-list",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/receipt-vouchers.<format>/?",
+    "permissions": [
+      "IsAuthenticated",
+      "WorkflowRoleGate"
+    ],
+    "public": false,
+    "view": "internal.views.receiptVouchers.ReceiptVoucherViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "receipt-voucher-list",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/receipt-vouchers/",
+    "permissions": [
+      "IsAuthenticated",
+      "WorkflowRoleGate"
+    ],
+    "public": false,
+    "view": "internal.views.receiptVouchers.ReceiptVoucherViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "receipt-voucher-detail",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/receipt-vouchers/<pk>.<format>/?",
+    "permissions": [
+      "IsAuthenticated",
+      "WorkflowRoleGate"
+    ],
+    "public": false,
+    "view": "internal.views.receiptVouchers.ReceiptVoucherViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "receipt-voucher-detail",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/receipt-vouchers/<pk>/",
+    "permissions": [
+      "IsAuthenticated",
+      "WorkflowRoleGate"
+    ],
+    "public": false,
+    "view": "internal.views.receiptVouchers.ReceiptVoucherViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET"
+    ],
+    "name": "receipt-voucher-next-number",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/receipt-vouchers/next-number.<format>/?",
+    "permissions": [
+      "IsAuthenticated",
+      "WorkflowRoleGate"
+    ],
+    "public": false,
+    "view": "internal.views.receiptVouchers.ReceiptVoucherViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET"
+    ],
+    "name": "receipt-voucher-next-number",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/receipt-vouchers/next-number/",
+    "permissions": [
+      "IsAuthenticated",
+      "WorkflowRoleGate"
+    ],
+    "public": false,
+    "view": "internal.views.receiptVouchers.ReceiptVoucherViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET"
+    ],
+    "name": "receipt-voucher-totals",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/receipt-vouchers/totals.<format>/?",
+    "permissions": [
+      "IsAuthenticated",
+      "WorkflowRoleGate"
+    ],
+    "public": false,
+    "view": "internal.views.receiptVouchers.ReceiptVoucherViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET"
+    ],
+    "name": "receipt-voucher-totals",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/receipt-vouchers/totals/",
+    "permissions": [
+      "IsAuthenticated",
+      "WorkflowRoleGate"
+    ],
+    "public": false,
+    "view": "internal.views.receiptVouchers.ReceiptVoucherViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "report-list-create",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/reports",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.ReportListCreateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "report-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/reports/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.ReportDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "supplier-payables",
+    "pagination": null,
+    "path": "/api/v1/supplier-payables",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "procurement.views.SupplierPayablesView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "supplier-payment-list-create",
+    "pagination": null,
+    "path": "/api/v1/supplier-payments",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "procurement.views.SupplierPaymentListCreateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "supplier-payment-detail",
+    "pagination": null,
+    "path": "/api/v1/supplier-payments/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "procurement.views.SupplierPaymentDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "supplier-payment-cancel",
+    "pagination": null,
+    "path": "/api/v1/supplier-payments/<int:pk>/cancel",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "procurement.views.SupplierPaymentCancelView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "supplier-payment-decide",
+    "pagination": null,
+    "path": "/api/v1/supplier-payments/<int:pk>/decide",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "procurement.views.SupplierPaymentDecisionView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "supplier-payment-post",
+    "pagination": null,
+    "path": "/api/v1/supplier-payments/<int:pk>/post",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "procurement.views.SupplierPaymentPostView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "supplier-quotation-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/supplier-quotations/<int:pk>",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.SupplierQuotationDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "supplier-quotation-create-po",
+    "pagination": null,
+    "path": "/api/v1/supplier-quotations/<int:pk>/create-po",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.SupplierQuotationCreatePOView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "supplier-quotation-create-quotation",
+    "pagination": null,
+    "path": "/api/v1/supplier-quotations/<int:pk>/create-quotation",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.SupplierQuotationCreateCustomerQuotationView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "supplier-quotation-decide",
+    "pagination": null,
+    "path": "/api/v1/supplier-quotations/<int:pk>/decide",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.SupplierQuotationDecideView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "POST"
+    ],
+    "name": "supplier-quotation-files",
+    "pagination": null,
+    "path": "/api/v1/supplier-quotations/<int:pk>/files",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.SupplierQuotationFilesView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "POST"
+    ],
+    "name": "supplier-quotation-file",
+    "pagination": null,
+    "path": "/api/v1/supplier-quotations/<int:pk>/files/<int:file_id>",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.SupplierQuotationFilesView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "supplier-quotation-reopen",
+    "pagination": null,
+    "path": "/api/v1/supplier-quotations/<int:pk>/reopen",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.SupplierQuotationReopenView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "supplier-quotation-revise",
+    "pagination": null,
+    "path": "/api/v1/supplier-quotations/<int:pk>/revise",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.SupplierQuotationReviseView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "supplier-quotation-submit",
+    "pagination": null,
+    "path": "/api/v1/supplier-quotations/<int:pk>/submit",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.SupplierQuotationSubmitView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "supplier-rfq-list-create",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/supplier-rfqs",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.SupplierRFQListCreateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "supplier-rfq-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/supplier-rfqs/<int:pk>",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.SupplierRFQDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "supplier-rfq-cancel",
+    "pagination": null,
+    "path": "/api/v1/supplier-rfqs/<int:pk>/cancel",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.SupplierRFQCancelView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "supplier-rfq-email",
+    "pagination": null,
+    "path": "/api/v1/supplier-rfqs/<int:pk>/email",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.SupplierRFQEmailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "supplier-rfq-email-copy",
+    "pagination": null,
+    "path": "/api/v1/supplier-rfqs/<int:pk>/emails/<int:email_id>",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.SupplierRFQEmailCopyView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "supplier-rfq-files",
+    "pagination": null,
+    "path": "/api/v1/supplier-rfqs/<int:pk>/files",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.SupplierRFQFilesView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE"
+    ],
+    "name": "supplier-rfq-file",
+    "pagination": null,
+    "path": "/api/v1/supplier-rfqs/<int:pk>/files/<int:file_id>",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.SupplierRFQFileDeleteView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "POST"
+    ],
+    "name": "supplier-rfq-item-image",
+    "pagination": null,
+    "path": "/api/v1/supplier-rfqs/<int:pk>/items/<int:item_id>/image",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.SupplierRFQItemImageView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "supplier-rfq-mark-sent",
+    "pagination": null,
+    "path": "/api/v1/supplier-rfqs/<int:pk>/mark-sent",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.SupplierRFQSendView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "POST"
+    ],
+    "name": "supplier-rfq-quote-start",
+    "pagination": null,
+    "path": "/api/v1/supplier-rfqs/<int:pk>/quotation",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.SupplierRFQQuoteStartView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "supplier-rfq-options",
+    "pagination": null,
+    "path": "/api/v1/supplier-rfqs/options",
+    "permissions": [
+      "IsAuthenticated",
+      "CanUseRFQs"
+    ],
+    "public": false,
+    "view": "procurement.rfq_views.RFQOptionsView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "supplier-list-create",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/suppliers",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "procurement.views.SupplierListCreateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "supplier-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/suppliers/<int:serial>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "procurement.views.SupplierDetailView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET"
+    ],
+    "name": "supplier-account-options",
+    "pagination": null,
+    "path": "/api/v1/suppliers/account-options",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "procurement.views.SupplierAccountOptionsView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "taskattachment-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/task-attachments.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.TaskAttachmentViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "taskattachment-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/task-attachments/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.TaskAttachmentViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE"
+    ],
+    "name": "task-attachment-delete",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/task-attachments/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.TaskAttachmentDeleteView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "taskattachment-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/task-attachments/<pk>.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.TaskAttachmentViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "taskattachment-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/task-attachments/<pk>/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.TaskAttachmentViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "taskcomment-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/task-comments.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.TaskCommentViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "taskcomment-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/task-comments/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.TaskCommentViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "taskcomment-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/task-comments/<pk>.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.TaskCommentViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "taskcomment-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/task-comments/<pk>/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.TaskCommentViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE"
+    ],
+    "name": "task-submission-delete",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/task-submissions/<int:pk>",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.TaskSubmissionDeleteView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "task-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/tasks.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.TaskViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "task-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/tasks/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.TaskViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "task-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/tasks/<pk>.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.TaskViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "task-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/tasks/<pk>/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.TaskViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "PATCH"
+    ],
+    "name": "task-move-to-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/tasks/<pk>/move_to_list.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.TaskViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "PATCH"
+    ],
+    "name": "task-move-to-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/tasks/<pk>/move_to_list/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.TaskViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "trackerchangelog-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/tracker-change-logs.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.trucker_log_change.TrackerChangeLogViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "trackerchangelog-list",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/tracker-change-logs/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.trucker_log_change.TrackerChangeLogViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "trackerchangelog-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/tracker-change-logs/<pk>.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.trucker_log_change.TrackerChangeLogViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "trackerchangelog-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/tracker-change-logs/<pk>/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.trucker_log_change.TrackerChangeLogViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "transaction-list",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/transactions.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.TransactionViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "transaction-list",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/transactions/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.TransactionViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "transaction-detail",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/transactions/<pk>.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.TransactionViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "transaction-detail",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/transactions/<pk>/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.TransactionViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET"
+    ],
+    "name": "transaction-by-category",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/transactions/by_category.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.TransactionViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET"
+    ],
+    "name": "transaction-by-category",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/transactions/by_category/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.TransactionViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET"
+    ],
+    "name": "transaction-today-transactions",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/transactions/today_transactions.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.TransactionViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET"
+    ],
+    "name": "transaction-today-transactions",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/transactions/today_transactions/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.dailycashViews.TransactionViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "warehouse-list-create",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/warehouse/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.wirehouseView.WarehouseListCreateView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "class",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "warehouse-detail",
+    "pagination": "PageNumberPagination",
+    "path": "/api/v1/warehouse/<int:pk>/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "internal.views.wirehouseView.WarehouseRetrieveUpdateDestroyView"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "weekly-plan-list",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/weekly-plans.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.WeeklyPlanViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "name": "weekly-plan-list",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/weekly-plans/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.WeeklyPlanViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "weekly-plan-detail",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/weekly-plans/<pk>.<format>/?",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.WeeklyPlanViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "viewset",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PATCH",
+      "PUT"
+    ],
+    "name": "weekly-plan-detail",
+    "pagination": "CustomPageNumberPagination",
+    "path": "/api/v1/weekly-plans/<pk>/",
+    "permissions": [
+      "IsAuthenticated"
+    ],
+    "public": false,
+    "view": "employee.views.WeeklyPlanViewSet"
+  },
+  {
+    "authentication": [
+      "PenJWTAuthentication"
+    ],
+    "dynamic_permissions": false,
+    "kind": "function",
+    "methods": [
+      "GET"
+    ],
+    "name": "health-check",
+    "pagination": null,
+    "path": "/health/",
+    "permissions": [
+      "AllowAny"
+    ],
+    "public": true,
+    "view": "penmanagement.views.health_check"
+  }
+]
