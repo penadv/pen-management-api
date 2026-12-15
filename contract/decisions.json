@@ -1,4 +1,7 @@
 {
+  "GET /health/": {
+    "decision": "keep"
+  },
   "GET /api/v1/org-data/": {
     "decision": "keep"
   }

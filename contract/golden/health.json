@@ -1,0 +1,17 @@
+{
+  "request": {
+    "method": "GET",
+    "path": "/health/"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "status": "ok",
+      "database": "connected",
+      "cache": "ok"
+    }
+  }
+}
