@@ -13,8 +13,12 @@
       "content-type": "application/json"
     },
     "body": {
-      "user": ["This field is required."],
-      "password": ["This field is required."]
+      "user": [
+        "This field is required."
+      ],
+      "password": [
+        "This field is required."
+      ]
     }
   }
 }

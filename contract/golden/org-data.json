@@ -76,10 +76,22 @@
         }
       ],
       "branches_by_legal_entity": {
-        "pen_iraq": ["Baghdad", "Erbil", "Karbala"],
-        "pen_mumayyaz_iraq": ["Baghdad", "Erbil", "Karbala"],
-        "pen_intl": ["International"],
-        "concept_turkiye": ["Istanbul"]
+        "pen_iraq": [
+          "Baghdad",
+          "Erbil",
+          "Karbala"
+        ],
+        "pen_mumayyaz_iraq": [
+          "Baghdad",
+          "Erbil",
+          "Karbala"
+        ],
+        "pen_intl": [
+          "International"
+        ],
+        "concept_turkiye": [
+          "Istanbul"
+        ]
       },
       "currencies": [
         {
