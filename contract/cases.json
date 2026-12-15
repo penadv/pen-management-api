@@ -1,0 +1,29 @@
+[
+  {
+    "name": "health",
+    "method": "GET",
+    "path": "/health/"
+  },
+  {
+    "name": "org-data",
+    "method": "GET",
+    "path": "/api/v1/org-data/"
+  },
+  {
+    "name": "not-found",
+    "method": "GET",
+    "path": "/api/v1/this-does-not-exist"
+  },
+  {
+    "name": "org-data-post-not-allowed",
+    "method": "POST",
+    "path": "/api/v1/org-data/"
+  },
+  {
+    "name": "login-empty-body",
+    "method": "POST",
+    "path": "/api/v1/auth/login",
+    "headers": { "Content-Type": "application/json" },
+    "body": {}
+  }
+]
