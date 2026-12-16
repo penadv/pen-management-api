@@ -1,6 +1,7 @@
 import eslint from "@eslint/js";
 import { defineConfig, globalIgnores } from "eslint/config";
 import tseslint from "typescript-eslint";
+import globals from "globals";
 
 export default defineConfig([
   globalIgnores(["dist/"]),
@@ -13,5 +14,9 @@ export default defineConfig([
         { argsIgnorePattern: "^_" },
       ],
     },
+  },
+  {
+    files: ["contract/**/*.js"],
+    languageOptions: { globals: globals.node },
   },
 ]);
