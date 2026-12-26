@@ -33,3 +33,9 @@ export class ServiceUnavailableError extends AppError {
     super("DB not available", 503, "DB_UNAVAILABLE");
   }
 }
+
+export class MethodNotAllowedError extends AppError {
+  constructor() {
+    super("Method is not allowed", 405, "METHOD_NOT_ALLOWED");
+  }
+}

@@ -6,8 +6,9 @@ import {
   notFoundHandler,
   translateBodyParserError,
 } from "./middleware/errors.js";
-import { ServiceUnavailableError } from "./errors.js";
+import { MethodNotAllowedError, ServiceUnavailableError } from "./errors.js";
 import type { HealthChecker } from "./repository/HealthRepository.js";
+import { orgData } from "./org-data.js";
 
 export default function createApp(logger: Logger, healthRepo: HealthChecker) {
   const app = express();
@@ -27,6 +28,15 @@ export default function createApp(logger: Logger, healthRepo: HealthChecker) {
       logger.error({ err: error }, "DB health check failed");
       throw new ServiceUnavailableError();
     }
+  });
+
+  app.get("/api/v1/org-data/", (_, res) => {
+    res.json(orgData);
+  });
+
+  app.all("/api/v1/org-data/", (_, res) => {
+    res.setHeader("Allow", "GET");
+    throw new MethodNotAllowedError();
   });
 
   app.use(notFoundHandler);
