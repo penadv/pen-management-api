@@ -34,7 +34,8 @@ export default function createApp(logger: Logger, healthRepo: HealthChecker) {
     res.json(orgData);
   });
 
-  app.all("/api/v1/org-data/", () => {
+  app.all("/api/v1/org-data/", (_, res) => {
+    res.setHeader("Allow", "GET");
     throw new MethodNotAllowedError();
   });
 
