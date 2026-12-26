@@ -4,5 +4,9 @@
   },
   "GET /api/v1/org-data/": {
     "decision": "keep"
+  },
+  "POST /api/v1/org-data/": {
+    "decision": "changed",
+    "note": "Our new Express app answers with an error shap, thus the body is not equal to Django's response body. It will be covered in a ordinary test"
   }
 }
