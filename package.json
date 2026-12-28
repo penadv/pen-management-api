@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "description": "Pen Management backend API rewriting in TS",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "type": "module",
   "engines": {
     "node": ">=24"
