@@ -11,8 +11,6 @@ This is a learning project, built in small tickets with tests and CI from the st
 | `GET /health`           | Done                                          |
 | `GET /health/db`        | Done                                          |
 | `GET /api/v1/org-data/` | Done, passes the parity test                  |
-| Auth (login, refresh)   | Next: password hashes, then login, then JWTs  |
-| Everything else         | Not started, see `contract/routes.json`       |
 
 ## Requirements
 
