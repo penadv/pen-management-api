@@ -77,42 +77,6 @@ A case in `contract/parity-skip.json` is skipped and its reason shows in the tes
 
 Only GET and POST requests are supported by the parity test so far. Any other method stops the test with an error.
 
-### Regenerate the route inventory
-
-Run this from the Django repository, with the Python environment of that project. Use `git archive main` into a temporary folder to inventory exactly `main`:
-
-```bash
-python ../pen-management-api/contract/tools/dump_routes.py --out ../pen-management-api/contract/routes.json
-```
-
-The script is read-only and never touches a database.
-
-### Run the reference Django locally
-
-The reference is `main` of the Django repository, run in Docker with its default sqlite settings. `git archive` exports only tracked files, so no real data, `.env` or local database comes along. Never record against staging or production.
-
-From the Django folder (it listens on `http://localhost:8000`):
-
-```bash
-export DJANGO_DIR=/tmp/django-main
-rm -rf $DJANGO_DIR && mkdir -p $DJANGO_DIR
-git archive main | tar -x -C $DJANGO_DIR
-docker run -d --name django-ref -p 8000:8000 -v $DJANGO_DIR:/app -w /app python:3.13-slim \
-  sh -c "pip install -q -r requirements.txt && python manage.py migrate --noinput && python manage.py runserver 0.0.0.0:8000"
-```
-
-The first start installs the requirements and migrates an empty database, so it takes a minute or two. Wait until this answers `200`:
-
-```bash
-curl --fail --retry 60 --retry-delay 5 --retry-all-errors http://localhost:8000/health/
-```
-
-Stop and remove it when you are done:
-
-```bash
-docker rm -f django-ref
-```
-
 ### Record golden responses
 
 `contract/cases.json` lists the requests to record: a name, a method, a path, and optionally headers and a body. The script writes `contract/golden/<name>.json` with the request and the response status, `content-type` and body (parsed JSON when it is JSON). A not-found answer records only its status.
