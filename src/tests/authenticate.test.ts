@@ -1,0 +1,1 @@
+// passes a hand-made UserFinder (no database) and checks the three results, the order of the checks and the dummy verification
