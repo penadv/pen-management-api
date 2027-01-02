@@ -21,7 +21,10 @@ export async function authenticate(
   password: string,
 ): Promise<AuthResult> {
   const user = await userfinder.findByIdentifier(identifier);
-  if (!user) return { kind: "invalid" };
+  if (!user) {
+    await verifyDjangoPassword(password, "x".repeat(40));
+    return { kind: "invalid" };
+  }
 
   const isPasswordCorrect = await verifyDjangoPassword(password, user.password);
   if (!isPasswordCorrect) return { kind: "invalid" };
