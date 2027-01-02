@@ -22,7 +22,8 @@ export async function authenticate(
 ): Promise<AuthResult> {
   const user = await userfinder.findByIdentifier(identifier);
   if (!user) {
-    const dummyHash = "pbkdf2_sha256$600000$659zaTkArlluLSqB8pDM97$" + "x".repeat(44);
+    const dummyHash =
+      "pbkdf2_sha256$600000$659zaTkArlluLSqB8pDM97$" + "x".repeat(44);
     await verifyDjangoPassword(password, dummyHash);
     return { kind: "invalid" };
   }

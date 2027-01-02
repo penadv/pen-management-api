@@ -1,6 +1,6 @@
 import type { Pool } from "pg";
 
-type UserRow = {
+export type UserRow = {
   id: number;
   serial: number;
   password: string;
